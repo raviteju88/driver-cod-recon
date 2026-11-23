@@ -1,0 +1,16 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# Excel locks & temp files
+~$*
+*.tmp
+
+# Local logs & output data archives
+daily_reconciliation.log
+output/archive/
+input/
+output/
